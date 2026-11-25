@@ -1,0 +1,173 @@
+
+
+print("please first write a file name \n")
+
+file_name=input("enter your file name here \n ")
+
+print("-" *  50)
+
+# file se humne file mein likhna suru kiya hain.
+
+def write():
+
+    with open(file_name + ".txt","w")as f:
+
+        for i in range(1,6):
+
+         name=input("enter your 5 student name \n ")
+         
+         f.write(name + "\n")
+
+         print("-" *  50)
+
+    print("successfully student name save in a file")
+
+    print("-" *  50)
+
+  
+
+#-------------------------------------------------------------------------------------------------------
+
+
+# yha se hum data ko read krne ka program banaye hain
+
+
+def read():
+
+    with open(file_name + ".txt","r")as f:
+
+       print(f.read())
+
+       
+
+
+    print("-" *  50)
+
+
+#-------------------------------------------------------------------------------------------------------
+
+
+# yha se humne file mein naya name add krna suru kiya hain .
+
+
+def new_add():
+
+   with open(file_name + ".txt","a")as f:
+
+      number=int(input("enter your number to stop the loop ."))
+
+      for i in range(1,number+1):
+
+        new_name=input("enter your new student name to store in a file \n ")
+
+        f.write(new_name + "\n")
+
+        print("-"*50)
+
+
+    
+   print("successfully new student name save in a file : ")
+
+   print("-" *  50)
+
+   
+
+
+#-------------------------------------------------------------------------------------------------------------
+
+# yha se hum student ka name search karenge ki file mein hain ki nhi.
+
+
+
+def search_name():
+
+    found=False
+
+    search=input("enter your student name you have search \n")
+
+    with open(file_name + ".txt","r") as f:
+
+        for result in f:
+
+         if search == result.strip() :
+
+            found=True
+
+            break
+
+    if found == True:
+
+       print("student name found in a file : ",search)
+
+    else:
+
+       print("not found any this student name in a file")
+
+    print("-" *  50)
+
+#-------------------------------------------------------------------------------------------------------------
+
+# yha se hum function calling suru kiye hain.
+
+
+while True:
+
+   print("0 for exit ")      
+
+   print("1 for write a student name in a file \n ") 
+
+   print("2 for read a file \n ") 
+
+   print("3 for add new student name in file: ")
+
+   print("4 for search studet name in a file : ")
+
+   print("-" *  50)
+
+   choice=int(input("enter your choice given below \n"))
+
+
+   match choice:
+
+      case 0:
+
+         if choice == 0:
+
+            print("thanks sir or madam using this project")
+
+            break
+
+         print("-" *  50)
+
+
+      case 1:
+
+         write()
+
+         print("-" *  50)
+
+
+      case 2:
+
+         read()
+
+         print("-" *  50)
+
+
+      case 3:
+
+         new_add()
+
+         print("-" *  50)
+
+
+      case 4:
+
+         search_name()
+
+         print("-" *  50)
+
+      case _ :
+
+         print("Invalid choice please a choose a number given below")
+         
