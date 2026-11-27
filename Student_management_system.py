@@ -39,7 +39,7 @@ def read():
        print(f.read())
 
        print("-" *  50)
-       
+
        print("successfully read a file")
 
 
@@ -153,7 +153,7 @@ while True:
 
    print("-" *  50)
 
-   print("please choose a 1 number to write a student name into a file then you choose any number \n")
+   print("IF your want to exit this program please choose 0 otherwise \nplease choose a 1 number to write a student name into a file then you choose any number \n")
    
    choice=int(input("enter your choice given below \n"))
 
