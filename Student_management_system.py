@@ -1,4 +1,4 @@
-
+import os
 
 print("please first write a file name \n")
 
@@ -38,7 +38,9 @@ def read():
 
        print(f.read())
 
+       print("-" *  50)
        
+       print("successfully read a file")
 
 
     print("-" *  50)
@@ -54,7 +56,9 @@ def new_add():
 
    with open(file_name + ".txt","a")as f:
 
-      number=int(input("enter your number to stop the loop ."))
+      number=int(input("enter your number to stop the loop. \n"))
+
+      print("-" * 50)
 
       for i in range(1,number+1):
 
@@ -68,7 +72,7 @@ def new_add():
     
    print("successfully new student name save in a file : ")
 
-   print("-" *  50)
+   
 
    
 
@@ -107,23 +111,50 @@ def search_name():
 
 #-------------------------------------------------------------------------------------------------------------
 
+# yha se humne file ko delte krne ke liye program banaya hain.
+
+def delet_file():
+
+   print("your file name is : ",file_name)
+
+   print("-" * 50)
+
+   delet_file_name=input("enter your file name to delete : \n")
+
+   print("-" * 50)
+
+   os.remove(delet_file_name + ".txt")
+
+   print("your file is succesfully deleted \n")
+   
+
+#-------------------------------------------------------------------------------------------------------------
+
+
+
+
+
 # yha se hum function calling suru kiye hain.
 
 
 while True:
 
-   print("0 for exit ")      
+   print("0 for exit \n")  
 
    print("1 for write a student name in a file \n ") 
 
    print("2 for read a file \n ") 
 
-   print("3 for add new student name in file: ")
+   print("3 for add new student name in file: \n ")
 
-   print("4 for search studet name in a file : ")
+   print("4 for search studet name in a file : \n")
+
+   print("5 for delete a file you create a permanently : \n")
 
    print("-" *  50)
 
+   print("please choose a 1 number to write a student name into a file then you choose any number \n")
+   
    choice=int(input("enter your choice given below \n"))
 
 
@@ -137,7 +168,7 @@ while True:
 
             break
 
-         print("-" *  50)
+         
 
 
       case 1:
@@ -146,12 +177,16 @@ while True:
 
          print("-" *  50)
 
+         
+
 
       case 2:
 
          read()
 
          print("-" *  50)
+
+      
 
 
       case 3:
@@ -160,12 +195,27 @@ while True:
 
          print("-" *  50)
 
+         
+
 
       case 4:
 
          search_name()
 
          print("-" *  50)
+
+         
+
+
+      case 5:
+
+         delet_file()
+
+         print("thakyou sir using this project : ")
+
+         break
+
+
 
       case _ :
 
